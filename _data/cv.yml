@@ -9,7 +9,7 @@
   contents:
     - title: PhD in Computing
       institution: Imperial College London, UK
-      year: 2022 - present
+      year: 2022 - 2026
       description:
         - Supervisor<span>:</span> Prof. <a href="https://www.imperial.ac.uk/people/s.zafeiriou">Stefanos Zafeiriou</a>
         - Research areas<span>:</span> diffusion models, human avatars, generative AI
@@ -18,13 +18,16 @@
       year: 2016 - 2022
       description:
         - GPA<span>:</span> 9.54/10, ranked 1st in <em>Electronics and Systems</em> major among the 2022 class
-        - Thesis<span>:</span> “Photo-realistic neural rendering for emotion-related semantic manipulation of unconstrained facial videos”, Advisors<span>:</span> Prof. <a href="https://robotics.ntua.gr/members/maragos/">Petros Maragos</a>, Dr. <a href="https://users.ics.forth.gr/~troussos/index.html">Anastasios Roussos</a>
+        - Thesis Advisors<span>:</span> Prof. <a href="https://robotics.ntua.gr/members/maragos/">Petros Maragos</a>, Dr. <a href="https://users.ics.forth.gr/~troussos/index.html">Anastasios Roussos</a>
 
 - title: Experience
   type: time_table
   contents:
+    - title: Member of Technical Staff
+      institution: Odyssey, UK
+      year: Oct, 2026 - present
     - title: Research Scientist Intern
-      institution: Meta Reality Labs, Burlingame, CA, USA
+      institution: Meta Reality Labs, Burlingame, CA
       year: Sep, 2024 - Dec, 2024
     - title: Student Researcher
       institution: Google, London, UK
@@ -36,7 +39,7 @@
       institution: Imperial College London
       year: Jan, 2023 - present
       description:
-        - Modules<span>:</span> Computer Vision (<a href="https://www.imperial.ac.uk/computing/current-students/courses/60006/">COMP60006</a>), Introduction to Machine Learning (<a href="https://www.imperial.ac.uk/computing/current-students/courses/70050/">COMP70050</a>), Deep Learning (<a href="https://www.imperial.ac.uk/computing/current-students/courses/70010/">COMP70010</a>)
+        - Modules<span>:</span> Computer Vision (<a href="https://www.imperial.ac.uk/computing/current-students/courses/60006/">COMP60006</a>), Introduction to Machine Learning (<a href="https://www.imperial.ac.uk/computing/current-students/courses/70050/">COMP70050</a>), Deep Learning (<a href="https://www.imperial.ac.uk/computing/current-students/courses/70010/">COMP70010</a>), Machine Learning for Imaging (<a href="https://www.imperial.ac.uk/computing/current-students/courses/70014/">COMP70014</a>), Computing Practical 1 (<a href="https://www.imperial.ac.uk/computing/current-students/courses/40009/">COMP40009</a>)
 
 - title: Awards & Honors
   type: time_table

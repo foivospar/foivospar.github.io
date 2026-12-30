@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD candidate, Imperial College London
+subtitle: Member of Technical Staff, Odyssey
 
 profile:
   align: right
@@ -19,4 +19,4 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false  # includes social icons at the bottom of the page
 ---
 
-Hi! I am a PhD student at the [Department of Computing](https://www.imperial.ac.uk/computing/), [Imperial College London](https://www.imperial.ac.uk/), advised by Prof. [Stefanos Zafeiriou](https://www.imperial.ac.uk/people/s.zafeiriou). My research interests revolve around Computer Vision and Machine Learning, focusing on 3D and 2D human avatars using image and video diffusion models. I have worked as a Research Scientist Intern at Meta Reality Labs in Burlingame, CA, a Student Researcher at Google in London and a Research Intern at Huawei Technologies R&D, UK. Prior to starting my PhD, I did my undergraduate studies at the National Technical University of Athens, where I was supervised by Prof. [Petros Maragos](https://robotics.ntua.gr/members/maragos/) and Dr. [Anastasios Roussos](https://users.ics.forth.gr/~troussos/) during my thesis.
+Hi! I’m a Member of Technical Staff at [Odyssey](https://odyssey.systems/), where we're building physical intelligence through world modeling. I hold a PhD from [Imperial College London](https://www.imperial.ac.uk/), where I was advised by Prof. [Stefanos Zafeiriou](https://www.imperial.ac.uk/people/s.zafeiriou), working on 3D and 2D human avatars using image and video diffusion models. I have worked as a Research Scientist Intern at Meta Reality Labs in Burlingame, CA, a Student Researcher at Google in London and a Research Intern at Huawei Technologies R&D, UK. I completed my undergraduate studies at the National Technical University of Athens, where my thesis was supervised by Prof. [Petros Maragos](https://robotics.ntua.gr/members/maragos/) and Dr. [Anastasios Roussos](https://users.ics.forth.gr/~troussos/).
